@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELQADERY.DIV | المنصة الرقمية الشاملة للتكنولوجيا والبرمجة</title>
+    
+    <meta name="description" content="منصة ELQADERY.DIV هي وجهتك الاحترافية لتعلم البرمجة، الذكاء الاصطناعي، العمل الحر، وتحقيق الربح من الإنترنت من خلال مقالات حصرية واستشارات تقنية متقدمة.">
+    <meta name="keywords" content="برمجة, ذكاء اصطناعي, ربح من الانترنت, عمل حر, تقنية, ويندوز, امن سيبراني, تطوير مواقع">
+    <meta name="author" content="ELQADERY.DIV">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elqadery-div.com/">
+    <meta property="og:title" content="ELQADERY.DIV | المنصة الرقمية الشاملة">
+    <meta property="og:description" content="مقالات حصرية وعميقة في مجالات التكنولوجيا والبرمجة والربح من الإنترنت.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517694712202-14dd9538aa97">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ELQADERY.DIV",
+      "url": "https://elqadery-div.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://elqadery-div.com/?search={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="navigateTo('home')">ELQADERY<span>.DIV</span></a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#" class="nav-link active" onclick="navigateTo('home')"><i class="fas fa-home"></i> الرئيسية</a>
+                <a href="#" class="nav-link" onclick="navigateTo('blog')"><i class="fas fa-book-open"></i> المدونة</a>
+                <a href="#" class="nav-link" onclick="navigateTo('services')"><i class="fas fa-cogs"></i> خدماتنا</a>
+                <a href="#" class="nav-link" onclick="navigateTo('about')"><i class="fas fa-user-shield"></i> من نحن</a>
+                <a href="#" class="nav-link" onclick="navigateTo('contact')"><i class="fas fa-envelope"></i> اتصل بنا</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn" aria-label="تغيير المظهر">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="menu-toggle" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="mainContent">
+        
+        <section id="homePage" class="page-section active-page">
+            <div class="hero-section">
+                <div class="hero-content fade-in">
+                    <h1>مستقبل التكنولوجيا والابتكار الرقمي بين يديك</h1>
+                    <p>اكتشف أدلة شاملة ومقالات احترافية في البرمجة، والذكاء الاصطناعي، والعمل الحر لمساعدتك في بناء مسيرتك الرقمية الناجحة.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="navigateTo('blog')">تصفح المدونة <i class="fas fa-arrow-left"></i></button>
+                        <button class="btn btn-secondary" onclick="navigateTo('services')">خدماتنا الاحترافية</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container section-padding">
+                <h2 class="section-title">مسارات المهارات الرقمية</h2>
+                <div class="skills-grid">
+                    <div class="skill-card scroll-reveal">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3>تطوير الويب</h3>
+                        <p>بناء واجهات الويب وتطبيقات الأنظمة بأحدث التقنيات لضمان السرعة والأمان.</p>
+                    </div>
+                    <div class="skill-card scroll-reveal">
+                        <i class="fas fa-brain skill-icon"></i>
+                        <h3>الذكاء الاصطناعي</h3>
+                        <p>استغلال نماذج تعلم الآلة والأتمتة لرفع كفاءة الأعمال والمشاريع الناشئة.</p>
+                    </div>
+                    <div class="skill-card scroll-reveal">
+                        <i class="fas fa-shield-alt skill-icon"></i>
+                        <h3>الأمن السيبراني</h3>
+                        <p>تأمين وحماية البيانات والشبكات الرقمية ضد التهديدات والاختراقات المتقدمة.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container section-padding">
+                <h2 class="section-title">أحدث المواضيع المختارة</h2>
+                <div class="articles-grid" id="featuredArticles">
+                    </div>
+            </div>
+
+            <div class="container section-paddingfaq">
+                <h2 class="section-title">الأسئلة الشائعة (FAQ)</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">هل المحتوى المتوفر في ELQADERY.DIV مجاني؟ <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer"><p>نعم، جميع المقالات، الشروحات، والأدلة التعليمية المتاحة على المنصة مجانية تماماً وتهدف لرفع الوعي الرقمي في العالم العربي.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">كيف يمكنني الاستفادة من الخدمات المدفوعة؟ <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer"><p>يمكنك التوجه لصفحة "خدماتنا"، واختيار الخدمة المناسبة (مثل بناء المواقع أو الاستشارات التقنية)، ثم ملء نموذج الطلب للتواصل الفوري.</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="newsletter-section">
+                <div class="container">
+                    <h3>اشترك في النشرة البريدية الحصرية</h3>
+                    <p>انضم إلى أكثر من 10,000 محترف وتقني وتلقَّ أحدث المقالات والكورسات مباشرة في بريدك.</p>
+                    <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+                        <input type="email" placeholder="أدخل بريدك الإلكتروني الاحترافي..." required>
+                        <button type="submit" class="btn btn-primary">اشترك الآن</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="blogPage" class="page-section container section-padding">
+            <h1 class="page-title">المدونة الرقمية الشاملة</h1>
+            <p class="page-subtitle">تصفح أضخم مكتبة مقالات تعليمية متعمقة في شتى مجالات التقنية والربح من الويب.</p>
+
+            <div class="blog-controls">
+                <div class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="blogSearchInput" placeholder="ابحث عن عنوان أو كلمة مفتاحية داخل المقالات...">
+                </div>
+                <div class="filter-tags" id="filterTags">
+                    <span class="tag active" data-category="all">الكل</span>
+                    <span class="tag" data-category="الربح من الإنترنت">الربح من الإنترنت</span>
+                    <span class="tag" data-category="الذكاء الاصطناعي">الذكاء الاصطناعي</span>
+                    <span class="tag" data-category="البرمجة">البرمجة</span>
+                    <span class="tag" data-category="التكنولوجيا">التكنولوجيا</span>
+                    <span class="tag" data-category="الأمن السيبراني">الأمن السيبراني</span>
+                </div>
+            </div>
+
+            <div class="articles-grid" id="blogArticlesContainer">
+                </div>
+        </section>
+
+        <section id="singlePostPage" class="page-section container section-padding">
+            <button class="btn btn-secondary back-btn" onclick="navigateTo('blog')"><i class="fas fa-arrow-right"></i> العودة للمدونة</button>
+            <article class="single-post-wrapper" id="singlePostContent">
+                </article>
+        </section>
+
+        <section id="aboutPage" class="page-section container section-padding">
+            <h1 class="page-title">من نحن</h1>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>منصة ELQADERY.DIV</h2>
+                    <p>تأسست منصة ELQADERY.DIV لتكون المنارة التقنية الأولى والموثوقة للمبرمجين، صناع المحتوى، ورواد الأعمال الرقميين في الوطن العربي. نحن نؤمن بأن المعرفة التقنية المتقدمة يجب أن تُصاغ بلغة عربية رصينة وسهلة الاستيعاب لتواكب التطور المتسارع عالمياً.</p>
+                    
+                    <div class="about-cards-sub">
+                        <div class="sub-card">
+                            <h3><i class="fas fa-eye color-primary"></i> رؤيتنا</h3>
+                            <p>تمكين الشباب العربي من قيادة التحول الرقمي وامتلاك مهارات المستقبل لإنشاء مشاريعهم المستقلة بنجاح.</p>
+                        </div>
+                        <div class="sub-card">
+                            <h3><i class="fas fa-bullseye color-primary"></i> رسالتنا</h3>
+                            <p>تقديم محتوى تعليمي فائق الجودة، مبني على تجارب عملية حقيقية في سوق العمل التقني، بعيداً عن السطحية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicesPage" class="page-section container section-padding">
+            <h1 class="page-title">خدماتنا الاحترافية</h1>
+            <p class="page-subtitle">نقدم حلولاً متكاملة لمساعدتك في بناء وتطوير مشروعك الرقمي بأعلى معايير الجودة العالمية.</p>
+            
+            <div class="services-grid" id="servicesContainer">
+                </div>
+        </section>
+
+        <section id="contactPage" class="page-section container section-padding">
+            <h1 class="page-title">اتصل بنا</h1>
+            <p class="page-subtitle">لديك استفسار، مشروع ترغب بتنفيذه، أو فرصة تعاون؟ تواصل معنا مباشرة وسيرد عليك فريقنا التقني خلال أقل من 24 ساعة.</p>
+
+            <div class="contact-wrapper">
+                <form class="contact-form" onsubmit="handleContactSubmit(event)">
+                    <div class="form-group">
+                        <label for="cName">الاسم الكامل</label>
+                        <input type="text" id="cName" required placeholder="أدخل اسمك الكريم">
+                    </div>
+                    <div class="form-group">
+                        <label for="cEmail">البريد الإلكتروني</label>
+                        <input type="email" id="cEmail" required placeholder="name@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="cSubject">الموضوع</label>
+                        <input type="text" id="cSubject" required placeholder="ما هو عنوان رسالتك؟">
+                    </div>
+                    <div class="form-group">
+                        <label for="cMessage">الرسالة التفصيلية</label>
+                        <textarea id="cMessage" rows="6" required placeholder="اكتب تفاصيل طلبك أو استفسارك هنا بكل وضوح..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">إرسال الرسالة الآن <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h3>ELQADERY<span>.DIV</span></h3>
+                <p>منصة عربية رائدة متخصصة في إثراء المحتوى التقني، وتطوير برمجيات الويب المتطورة، وتمكين الكوادر العربية في شتى مجالات العمل الرقمي الشامل.</p>
+            </div>
+            <div class="footer-links">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#" onclick="navigateTo('home')">الرئيسية</a></li>
+                    <li><a href="#" onclick="navigateTo('blog')">المدونة الرقمية</a></li>
+                    <li><a href="#" onclick="navigateTo('services')">خدماتنا</a></li>
+                    <li><a href="#" onclick="navigateTo('about')">من نحن</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>تابعنا على المنصات</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة &copy; 2026 لـ <a href="#">ELQADERY.DIV</a> - صُمم بكل حُب لدعم ريادة الأعمال التقنية.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
